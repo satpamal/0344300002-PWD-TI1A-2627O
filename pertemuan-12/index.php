@@ -147,8 +147,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
 		// Menyiapkan kueri INSERT.
 		$sqlInsert = "INSERT INTO tbl_kontak_nim
-                  (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
-                  VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+							(nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
+							VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
 
 		$stmt = mysqli_prepare($koneksi, $sqlInsert);
 
