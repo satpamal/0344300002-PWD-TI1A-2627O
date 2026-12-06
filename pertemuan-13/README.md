@@ -96,3 +96,31 @@ git push
 git add .
 git commit -m "menampilkan formulir edit dengan data awal dari database"
 git push
+
+## Tahap 7 - Menyempurnakan Pengelolaan Mode Formulir Edit
+
+1. Memisahkan status mode edit berdasarkan keberadaan parameter GET `id` dari status keberhasilan pengambilan record.
+2. Menentukan apakah formulir dapat ditampilkan berdasarkan mode tambah atau keberhasilan pengambilan record.
+3. Memastikan formulir tambah tidak ditampilkan ketika ID tidak valid atau record tidak ditemukan.
+4. Membatasi atribut `data-validation="contact"` hanya pada formulir tambah agar validasi JavaScript P12 tidak memproses formulir edit.
+5. Mempertahankan mekanisme `oldInput` pada formulir tambah dan data hasil SELECT pada formulir edit.
+
+**Hasil Pengerjaan:** Mode tambah dan edit dapat dibedakan. Formulir edit hanya ditampilkan apabila record berhasil ditemukan. Validasi JavaScript CREATE hanya diterapkan pada formulir tambah.
+
+**Batasan:** Formulir edit hanya digunakan untuk menampilkan data awal. Penyimpanan perubahan belum diterapkan dan menjadi materi P14.
+
+## Tahap 8 - Penyempurnaan Tampilan Formulir dan Data Kontak
+
+1. Menambahkan pembeda visual antara formulir tambah dan formulir edit.
+2. Menyempurnakan tampilan input, tombol, dan tautan Edit.
+3. Menampilkan setiap record hasil READ dalam bentuk kartu.
+4. Menyesuaikan tata letak kartu berdasarkan lebar layar.
+5. Mempertahankan struktur berkas dan alur pemrosesan pada `index.php` dan `style.css`.
+
+**Hasil Pengerjaan:** Formulir tambah, formulir edit, dan daftar data kontak memiliki tampilan yang lebih terstruktur dan responsif.
+
+**Batasan:** Perubahan pada tahap ini hanya mencakup tampilan dan tidak menambahkan proses UPDATE maupun DELETE.
+
+git add .
+git commit -m "menyempurnakan mode formulir edit dan dokumentasi P13"
+git push
