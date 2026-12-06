@@ -32,3 +32,18 @@ git push
 git add .
 git commit -m "memverifikasi fungsionalitas baseline pertemuan-13"
 git push
+
+## Tahap 3 - Menambahkan Pilihan Edit pada Halaman READ
+
+1. Menambahkan tautan **Edit** pada setiap record yang ditampilkan melalui operasi READ.
+2. Menggunakan kolom `id` sebagai kunci utama untuk mengidentifikasi record yang akan diedit.
+3. Mengirimkan nilai kunci utama melalui parameter GET pada URL dengan tujuan `edit.php`.
+4. Mempertahankan penyajian data dan pengamanan keluaran HTML yang telah diterapkan pada P12.
+
+**Hasil Pengerjaan:** Setiap record pada halaman READ telah dilengkapi tautan Edit yang membawa nilai kunci utama masing-masing melalui parameter GET.
+
+**Catatan:** Pada tahap ini, berkas `edit.php` belum diimplementasikan. Penerimaan dan validasi parameter GET serta pengambilan data untuk formulir edit akan dikerjakan pada tahap berikutnya.
+
+git add .
+git commit -m "menambahkan tautan edit pada setiap record di halaman read"
+git push
