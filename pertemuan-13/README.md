@@ -83,3 +83,27 @@ Catatan: [Tuliskan kendala jika ditemukan.]
 git add .
 git commit -m "memeriksa kesiapan basis data dan tabel kontak P13"
 git push
+
+## D.3 Pengujian Tautan Edit dan Pengiriman Primary Key
+
+**Hasil pemeriksaan tautan Edit:**
+
+| ID Record | Tautan Edit | Parameter ID pada URL | Hasil                 |
+| --------- | ----------- | --------------------- | --------------------- |
+| 9         | Dipilih     | `id=9`                | [Sesuai/Tidak sesuai] |
+| 10        | Dipilih     | `id=10`               | [Sesuai/Tidak sesuai] |
+
+**Contoh URL yang dihasilkan:**
+
+- Record ID 9: `index.php?id=9#contact`
+- Record ID 10: `index.php?id=10#contact`
+
+**Catatan hasil pengujian:**
+
+[Tuliskan hasil pemeriksaan aktual. Pastikan nilai parameter ID pada URL sesuai dengan ID record yang dipilih dan tampilan diarahkan ke bagian formulir Kontak.]
+
+**Status pengujian:** [Berhasil/Belum berhasil]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
