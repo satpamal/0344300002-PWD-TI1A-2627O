@@ -18,10 +18,21 @@ while ($baris = mysqli_fetch_assoc($hasil)) {
 	$dataKontak[] = $baris;
 }
 
-// P11: Pengujian sementara hasil pengambilan data.
-/* echo "<pre>";
-var_dump($dataKontak);
-echo "</pre>"; */
+// P13: Menerima dan memvalidasi ID record melalui GET.
+$pesanEdit = "";
+if (isset($_GET["id"])) {
+	// Memastikan parameter ID berupa teks.
+	$idInput = is_string($_GET["id"]) ? trim($_GET["id"]) : "";
+
+	// Memvalidasi ID sebagai bilangan bulat positif.
+	$idValid = filter_var($idInput, FILTER_VALIDATE_INT, ["options" => ["min_range" => 1]]);
+
+	if ($idValid === false) {
+		$pesanEdit = "ID data tidak valid.";
+	} else {
+		$pesanEdit = "ID data valid: " . $idValid;
+	}
+}
 
 
 
@@ -461,6 +472,10 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
 
 			</form>
 
+			<?php if (isset($_GET["id"])): ?>
+				<p><?= bersihkan($pesanEdit); ?></p>
+			<?php endif; ?>
+
 			<article id="hasilKontak" class="submission-result" aria-live="polite">
 				<h3>Data Kontak dari Basis Data</h3>
 				<?php if (count($dataKontak) > 0): ?>
@@ -471,7 +486,7 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
 							<p><strong>ID:</strong> <?= bersihkan($data["id"]); ?></p>
 
 							<!--P13-->
-							<p><a href="edit.php?id=<?= bersihkan($data["id"]); ?>">Edit</a></p>
+							<p>><a href="index.php?id=<?= bersihkan($data["id"]); ?>">Edit</a></p>
 
 							<p><strong>Nama:</strong> <?= bersihkan($data["nama"]); ?></p>
 							<p><strong>Email:</strong> <?= bersihkan($data["email"]); ?></p>

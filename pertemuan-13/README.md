@@ -37,13 +37,28 @@ git push
 
 1. Menambahkan tautan **Edit** pada setiap record yang ditampilkan melalui operasi READ.
 2. Menggunakan kolom `id` sebagai kunci utama untuk mengidentifikasi record yang akan diedit.
-3. Mengirimkan nilai kunci utama melalui parameter GET pada URL dengan tujuan `edit.php`.
+3. Mengirimkan nilai kunci utama melalui parameter GET pada URL dengan tujuan `index.php?id=<?= bersihkan($data["id"]); ?>`.
 4. Mempertahankan penyajian data dan pengamanan keluaran HTML yang telah diterapkan pada P12.
 
 **Hasil Pengerjaan:** Setiap record pada halaman READ telah dilengkapi tautan Edit yang membawa nilai kunci utama masing-masing melalui parameter GET.
 
-**Catatan:** Pada tahap ini, berkas `edit.php` belum diimplementasikan. Penerimaan dan validasi parameter GET serta pengambilan data untuk formulir edit akan dikerjakan pada tahap berikutnya.
+**Catatan:** Pada tahap ini, `index.php?id=<?= bersihkan($data["id"]); ?>` belum diimplementasikan. Penerimaan dan validasi parameter GET serta pengambilan data untuk formulir edit akan dikerjakan pada tahap berikutnya.
 
 git add .
 git commit -m "menambahkan tautan edit pada setiap record di halaman read"
+git push
+
+## Tahap 4 - Menerima dan Memvalidasi ID melalui GET
+
+1. Mengubah tujuan tautan Edit agar mengirimkan ID record melalui parameter GET ke `index.php`.
+2. Menerima parameter `id` menggunakan variabel `$_GET`.
+3. Memastikan nilai ID berbentuk teks dan merupakan bilangan bulat positif menggunakan `FILTER_VALIDATE_INT`.
+4. Menampilkan pesan hasil validasi untuk membedakan ID valid dan tidak valid.
+
+**Hasil Pengerjaan:** Aplikasi dapat menerima dan memvalidasi ID record melalui parameter GET.
+
+**Catatan:** Pada tahap ini belum dilakukan pengambilan record berdasarkan ID. Proses SELECT menggunakan MySQLi Prepared Statement akan dikerjakan pada tahap berikutnya.
+
+git add .
+git commit -m "menambahkan penerimaan dan validasi id melalui get"
 git push
