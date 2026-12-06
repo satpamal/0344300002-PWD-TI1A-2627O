@@ -62,3 +62,19 @@ git push
 git add .
 git commit -m "menambahkan penerimaan dan validasi id melalui get"
 git push
+
+## Tahap 5 - Mengambil Satu Record Berdasarkan ID
+
+1. Membuat kueri SELECT untuk mengambil satu record dari tabel `tbl_kontak_nim` berdasarkan kolom `id`.
+2. Menggunakan MySQLi Prepared Statement untuk mengikat parameter ID pada kueri.
+3. Menjalankan kueri dan mengambil hasilnya sebagai larik asosiatif.
+4. Menangani kondisi kueri gagal, data tidak ditemukan, dan data berhasil ditemukan.
+5. Menyimpan record yang ditemukan ke dalam variabel `$dataEdit` untuk digunakan pada formulir edit.
+
+**Hasil Pengerjaan:** Aplikasi dapat mengambil satu record berdasarkan ID yang valid dan membedakan kondisi data ditemukan maupun tidak ditemukan.
+
+**Catatan:** Pada tahap ini belum dibuat formulir edit dan belum dilakukan penyimpanan perubahan data ke basis data.
+
+git add .
+git commit -m "menambahkan select satu record berdasarkan id dengan prepared statement"
+git push
