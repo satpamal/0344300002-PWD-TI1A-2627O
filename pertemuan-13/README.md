@@ -60,3 +60,26 @@ Catatan kendala:
 git add .
 git commit -m "menyiapkan direktori dan lingkungan pengembangan pertemuan-13"
 git push
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+
+- Nama basis data: db_pwd_nim
+- Nama tabel: tbl_kontak_nim
+- Atribut primary key: id
+- Tipe data id: INT
+- AUTO_INCREMENT: Ya
+- Jumlah record saat pemeriksaan: [isi jumlah aktual]
+- Record yang tersedia untuk pengujian: [isi ID aktual]
+
+Hasil pemeriksaan:
+
+- Basis data tersedia: Ya/Tidak
+- Tabel kontak tersedia: Ya/Tidak
+- Primary key dan AUTO_INCREMENT sesuai: Ya/Tidak
+- Record kontak tersedia: Ya/Tidak
+
+Catatan: [Tuliskan kendala jika ditemukan.]
+
+git add .
+git commit -m "memeriksa kesiapan basis data dan tabel kontak P13"
+git push
