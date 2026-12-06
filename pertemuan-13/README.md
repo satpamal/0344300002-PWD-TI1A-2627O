@@ -129,3 +129,21 @@ git push
 git add .
 git commit -m "menyempurnakan mode formulir edit dan dokumentasi P13"
 git push
+
+## Tahap 9 - Pengujian Akhir dan Finalisasi P13
+
+1. Melakukan pengujian akhir terhadap pemilihan data dan penyajian formulir edit.
+2. Menguji kondisi primary key valid, tidak valid, dan record tidak ditemukan.
+3. Memastikan formulir tambah dan operasi CREATE tetap berfungsi.
+4. Memeriksa kembali tampilan formulir dan daftar data kontak.
+5. Memastikan seluruh proses penyimpanan perubahan belum diterapkan karena menjadi materi P14.
+
+**Hasil Pengujian:** Seluruh skenario pengujian yang direncanakan telah dilaksanakan sesuai hasil yang dicatat pada dokumentasi praktikum.
+
+**Kesimpulan:** Implementasi P13 telah mencakup pemilihan data berdasarkan primary key, validasi identitas data, pengambilan satu record menggunakan MySQLi prepared statement, penanganan data tidak ditemukan, dan penyajian formulir edit dengan data awal. Fungsionalitas CREATE dari P12 tetap dipertahankan.
+
+**Batasan:** Penyimpanan perubahan data melalui operasi UPDATE akan dikembangkan pada P14.
+
+git add .
+git commit -m "menyelesaikan pengembangan dan pengujian pertemuan-13"
+git push
