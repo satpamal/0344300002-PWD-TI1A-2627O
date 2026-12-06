@@ -78,3 +78,21 @@ git push
 git add .
 git commit -m "menambahkan select satu record berdasarkan id dengan prepared statement"
 git push
+
+## Tahap 6 - Menampilkan Formulir Edit dengan Data Awal
+
+1. Menentukan mode formulir berdasarkan keberhasilan pengambilan record melalui `$dataEdit`.
+2. Menggunakan `$dataEdit` sebagai sumber nilai awal pada mode edit.
+3. Mempertahankan `$oldInput` sebagai sumber nilai formulir pada mode tambah.
+4. Menyesuaikan penyajian nilai input teks, radio button, checkbox, select, dan textarea.
+5. Mengubah data minat dari format teks database menjadi larik agar dapat ditampilkan pada checkbox.
+6. Mempertahankan pengamanan keluaran menggunakan fungsi `bersihkan()`.
+7. Menonaktifkan pengiriman formulir edit sementara agar tidak diproses sebagai CREATE.
+
+**Hasil Pengerjaan:** Formulir dapat menampilkan data lama berdasarkan record yang dipilih, sedangkan formulir tambah tetap mempertahankan mekanisme `oldInput` dari P12.
+
+**Catatan:** Penyimpanan perubahan data belum diterapkan. Proses validasi dan UPDATE database akan dibahas pada P14.
+
+git add .
+git commit -m "menampilkan formulir edit dengan data awal dari database"
+git push
