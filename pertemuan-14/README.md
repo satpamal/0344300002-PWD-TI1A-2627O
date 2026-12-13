@@ -495,3 +495,20 @@ git push
 git add .
 git commit -m "menyusun kueri UPDATE tabel kontak P14"
 git push
+
+## G.3 Persiapan Kueri UPDATE
+
+- Fungsi: `mysqli_prepare()`
+- Koneksi: `$koneksi`
+- Kueri: `$sqlUpdate`
+- Variabel statement: `$stmtUpdate`
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan kode persiapan statement.]
+
+**Status:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "menyiapkan statement UPDATE menggunakan mysqli_prepare"
+git push
