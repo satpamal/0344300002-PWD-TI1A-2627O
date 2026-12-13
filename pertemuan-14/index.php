@@ -152,11 +152,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 		$_SESSION["form_errors"] = $errors;
 		$_SESSION["old_input"] = $oldInput;
 		unset($_SESSION["status_validasi"]);
-	}
-	if (count($errors) > 0) {
-		$_SESSION["form_errors"] = $errors;
-		$_SESSION["old_input"] = $oldInput;
-		unset($_SESSION["status_validasi"]);
 	} elseif ($aksiForm === "update") {
 		// Proses UPDATE dikembangkan pada bagian G.
 		// Memastikan primary key valid benar-benar menunjuk record yang ada.
@@ -207,10 +202,14 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 				}
 
 				mysqli_stmt_close($stmtUpdate);
+			} else {
+				$_SESSION["form_errors"] = ["Kueri UPDATE gagal disiapkan."];
+				$_SESSION["old_input"] = $oldInput;
 			}
 		}
 	} else {
 		// Proses CREATE tetap dipertahankan.
+		// Kode INSERT dari baseline P14 tetap berada di sini.
 		// Menggabungkan pilihan minat menjadi satu teks.
 		$minat = implode(", ", $minatValid);
 
