@@ -575,3 +575,21 @@ git push
 git add .
 git commit -m "menyelesaikan proses UPDATE dan penanganan kegagalan P14"
 git push
+
+## H.1 Memahami Pola PRG
+
+- Metode pengiriman formulir: POST
+- Metode setelah redirect: GET
+- Fungsi redirect: `header()`
+- Penghentian pemrosesan: `exit`
+- Penyimpanan pesan sementara: Session
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan alur POST, redirect, dan GET pada kode.]
+
+**Status:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "mendokumentasikan konsep PRG pada P14"
+git push
