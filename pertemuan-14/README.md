@@ -834,3 +834,31 @@ git push
 git add .
 git commit -m "memastikan pemisahan aksi formulir tambah dan edit P14"
 git push
+
+## J.2 Memastikan Formulir Edit Berdasarkan Record
+
+**Hasil pemeriksaan record ditemukan:**
+
+- Data awal formulir: [Ditampilkan/Tidak ditampilkan]
+- Tombol Simpan Perubahan: [Ditampilkan/Tidak ditampilkan]
+- Tautan Batal: [Ditampilkan/Tidak ditampilkan]
+
+**Hasil pemeriksaan record tidak ditemukan:**
+
+- Pesan data tidak ditemukan: [Ditampilkan/Tidak ditampilkan]
+- Tombol pengiriman formulir: [Tidak ditampilkan/Masih ditampilkan]
+
+**Hasil pemeriksaan mode tambah:**
+
+- Tombol Kirim: [Ditampilkan/Tidak ditampilkan]
+- Tombol Batal: [Ditampilkan/Tidak ditampilkan]
+
+**Catatan hasil pengujian:**
+
+[Tuliskan hasil pengujian aktual.]
+
+**Status:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "memastikan formulir edit berdasarkan record yang ditemukan P14"
+git push
