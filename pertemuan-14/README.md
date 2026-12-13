@@ -229,3 +229,34 @@ git push
 git add .
 git commit -m "menambahkan aksi formulir dan primary key P14"
 git push
+
+## D.4 Pemisahan Tombol Formulir Tambah dan Edit
+
+**Hasil pemeriksaan formulir tambah:**
+
+- Tombol Kirim: [Ditampilkan/Tidak ditampilkan]
+- Tombol Batal: [Ditampilkan/Tidak ditampilkan]
+
+**Hasil pemeriksaan formulir edit:**
+
+- Tombol Simpan Perubahan: [Ditampilkan/Tidak ditampilkan]
+- Tautan Batal: [Ditampilkan/Tidak ditampilkan]
+- Tujuan tautan Batal: [Sesuai/Tidak sesuai]
+
+**Hasil pemeriksaan record tidak ditemukan:**
+
+- Tombol pengiriman formulir: [Tidak ditampilkan/Masih ditampilkan]
+
+**Catatan hasil pengujian:**
+
+[Tuliskan hasil aktual pemeriksaan mode tambah dan edit.]
+
+**Status:** [Selesai/Belum selesai]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "membedakan tombol formulir tambah dan edit P14"
+git push
