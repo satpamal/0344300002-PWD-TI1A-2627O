@@ -414,3 +414,23 @@ Validasi sisi peladen telah disesuaikan untuk memeriksa nama, email, semester, t
 git add .
 git commit -m "menyesuaikan validasi data masukan P14"
 git push
+
+## F.4 Penyusunan Nilai Masukan
+
+- Nama larik: `$oldInput`
+- Jumlah elemen: 8
+- Data yang disimpan: nama, email, semester, tanggal, jenis pesan, minat, program studi, dan pesan.
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan kelengkapan elemen larik `$oldInput`.]
+
+**Status:** [Selesai/Belum selesai]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "menyusun nilai masukan formulir untuk P14"
+git push

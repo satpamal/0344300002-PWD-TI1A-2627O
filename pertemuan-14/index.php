@@ -146,6 +146,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 		"pesan" => $pesan
 	];
 
+
 	if (count($errors) > 0) {
 		// Menyimpan pesan kesalahan dan input lama ke session.
 		$_SESSION["form_errors"] = $errors;
