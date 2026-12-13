@@ -477,3 +477,21 @@ git push
 **Catatan kendala:**
 
 [Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+## G.2 Penyusunan Kueri UPDATE
+
+- Nama tabel: `tbl_kontak_nim`
+- Variabel kueri: `$sqlUpdate`
+- Jumlah atribut yang diperbarui: 8
+- Kondisi record: `WHERE id = ?`
+- Penggabungan pilihan minat: `implode(", ", $minatValid)`
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan kueri UPDATE dan kesesuaian atributnya dengan struktur tabel.]
+
+**Status:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "menyusun kueri UPDATE tabel kontak P14"
+git push
