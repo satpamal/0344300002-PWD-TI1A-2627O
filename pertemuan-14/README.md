@@ -862,3 +862,19 @@ git push
 git add .
 git commit -m "memastikan formulir edit berdasarkan record yang ditemukan P14"
 git push
+
+## J.3 Memastikan Penampilan Formulir pada Kondisi Normal
+
+- Kondisi penampilan formulir: `if (!$blokirForm)`
+- Formulir tambah pada kondisi normal: Ditampilkan
+- Formulir dapat digunakan: [Ya/Tidak]
+
+**Catatan hasil pemeriksaan:**
+
+[Tuliskan hasil pemeriksaan aktual.]
+
+**Status:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "mengatur penampilan formulir berdasarkan kondisi blokir P14"
+git push
