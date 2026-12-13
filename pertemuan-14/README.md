@@ -299,3 +299,23 @@ git push
 git add .
 git commit -m "menambahkan pemeriksaan aksi formulir P14"
 git push
+
+## E.3 Validasi Primary Key
+
+- Berkas: `index.php`
+- Variabel masukan: `$idInput`
+- Variabel hasil validasi: `$idUpdate`
+- Sumber nilai: `$_POST["id"]`
+- Fungsi validasi: `FILTER_VALIDATE_INT`
+- Batas minimum: `1`
+- Penanganan primary key tidak valid: Session, redirect, dan `exit`.
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan kode dan posisi validasi primary key.]
+
+**Status:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "menambahkan validasi primary key untuk UPDATE P14"
+git push
