@@ -676,3 +676,26 @@ git push
 git add .
 git commit -m "menambahkan pengelolaan session untuk PRG P14"
 git push
+
+## I.1 Penyimpanan Nilai Masukan ke Session
+
+**Hasil pemeriksaan kode:**
+
+- Validasi gagal: [Tersedia/Tidak tersedia]
+- Record tidak ditemukan: [Tersedia/Tidak tersedia]
+- Kueri UPDATE gagal disiapkan: [Tersedia/Tidak tersedia]
+- Eksekusi UPDATE gagal: [Tersedia/Tidak tersedia]
+
+**Catatan hasil pemeriksaan:**
+
+[Tuliskan hasil pemeriksaan aktual terhadap penyimpanan $oldInput ke dalam session.]
+
+**Status pemeriksaan:** [Sesuai/Belum sesuai]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "mempertahankan nilai masukan gagal UPDATE P14"
+git push
