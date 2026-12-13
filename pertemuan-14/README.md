@@ -164,3 +164,23 @@ Materi yang telah dipelajari:
 git add .
 git commit -m "mendokumentasikan pemahaman alur UPDATE P14"
 git push
+
+## D.1 Pemeriksaan Struktur Formulir Edit
+
+- Berkas yang diperiksa: `index.php`
+- Elemen formulir: `#contactForm`
+- Metode formulir: `POST`
+- Tujuan pengiriman: `index.php`
+- Pencegahan pengiriman pada mode edit: [Ditemukan/Tidak ditemukan]
+- Data lama pada formulir edit: [Ditampilkan/Tidak ditampilkan]
+- Tombol formulir tambah: [Tersedia/Tidak tersedia]
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan struktur formulir pada mode tambah dan edit.]
+
+**Status pemeriksaan:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "memeriksa struktur formulir edit P14"
+git push
