@@ -292,11 +292,11 @@ unset($_SESSION["blokir_form"]);
 $modeEdit = isset($_GET["id"]);
 $recordDitemukan = ($dataEdit !== null);
 
-// Menentukan sumber nilai awal formulir.
-$nilaiForm = $recordDitemukan ? $dataEdit : $oldInput;
+// P14: Modif penentuan sumber nilai awal formulir.
+$nilaiForm = ($recordDitemukan && !$hasOldInput) ? $dataEdit : $oldInput;
 
-// Mengubah data minat dari database menjadi larik.
-$minatForm = $recordDitemukan
+// P14: Modif mengubah data minat dari database menjadi larik.
+$minatForm = ($recordDitemukan && !$hasOldInput)
 	? array_map("trim", explode(",", $dataEdit["minat"]))
 	: ($oldInput["minat"] ?? []);
 
