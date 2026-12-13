@@ -655,3 +655,24 @@ git push
 git add .
 git commit -m "memeriksa penampilan flash message P14"
 git push
+
+## H.5 Pengelolaan Flash Message dan Session
+
+**Hasil pemeriksaan aktual:**
+
+- Pengambilan `form_errors`: [Sesuai/Belum sesuai]
+- Pengambilan `status_validasi`: [Sesuai/Belum sesuai]
+- Pengambilan `old_input`: [Sesuai/Belum sesuai]
+- Pemeriksaan `hasOldInput`: [Sesuai/Belum sesuai]
+- Pengambilan `blokir_form`: [Sesuai/Belum sesuai]
+- Penghapusan session setelah diambil: [Sesuai/Belum sesuai]
+
+**Status:** [Selesai/Belum selesai]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "menambahkan pengelolaan session untuk PRG P14"
+git push
