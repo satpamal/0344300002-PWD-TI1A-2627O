@@ -863,18 +863,20 @@ git add .
 git commit -m "memastikan formulir edit berdasarkan record yang ditemukan P14"
 git push
 
-## J.3 Memastikan Penampilan Formulir pada Kondisi Normal
+## J.3 Menerapkan dan Menguji Kondisi Penampilan Formulir
 
-- Kondisi penampilan formulir: `if (!$blokirForm)`
-- Formulir tambah pada kondisi normal: Ditampilkan
-- Formulir dapat digunakan: [Ya/Tidak]
+- Kondisi penampilan: `if (!$blokirForm)`
+- Pengujian kondisi normal: Formulir ditampilkan
+- Pengujian sementara `$blokirForm = true`: [Formulir disembunyikan/Tidak]
+- Setelah perintah sementara dihapus: [Formulir ditampilkan/Tidak]
+- Perintah pengujian sementara: Sudah dihapus
 
-**Catatan hasil pemeriksaan:**
+**Catatan hasil pengujian:**
 
 [Tuliskan hasil pemeriksaan aktual.]
 
 **Status:** [Selesai/Belum selesai]
 
 git add .
-git commit -m "mengatur penampilan formulir berdasarkan kondisi blokir P14"
+git commit -m "menerapkan kondisi penampilan formulir P14"
 git push
