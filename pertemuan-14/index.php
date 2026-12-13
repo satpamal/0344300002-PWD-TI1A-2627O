@@ -68,7 +68,7 @@ if (isset($_GET["id"])) {
 	}
 }
 
-// P12: Mengambil dan memvalidasi data formulir.
+// P12/P14: Memproses formulir tambah dan edit.
 $errors = [];
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
 	// P14
