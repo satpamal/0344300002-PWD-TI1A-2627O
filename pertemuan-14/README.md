@@ -344,3 +344,27 @@ git push
 git add .
 git commit -m "menyelesaikan pemeriksaan permintaan UPDATE P14"
 git push
+
+## F.1 Pengambilan Data Masukan Formulir
+
+- Berkas: `index.php`
+- Sumber data: `$_POST`
+- Data teks: nama, email, semester, tanggal, jenis pesan, program studi, dan pesan.
+- Data checkbox: `minat`
+- Pemeriksaan tipe data: `is_string()` dan `is_array()`
+- Pembatasan pilihan checkbox: `HTML` dan `CSS`
+- Penghapusan pilihan ganda: `array_unique()`
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan kode pengambilan data formulir.]
+
+**Status:** [Selesai/Belum selesai]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "menyesuaikan pengambilan data formulir P14"
+git push
