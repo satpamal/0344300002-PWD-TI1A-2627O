@@ -778,3 +778,32 @@ git push
 git add .
 git commit -m "mempertahankan nilai seluruh elemen formulir edit P14"
 git push
+
+## I.5 Pengujian Primary Key dan Record Tidak Ditemukan
+
+**Hasil pengujian primary key tidak valid:**
+
+- ID yang diuji: [Isi nilai ID]
+- Pesan kesalahan: [Ditampilkan/Tidak ditampilkan]
+- Formulir: [Diblokir/Tidak diblokir]
+
+**Hasil pengujian record tidak ditemukan:**
+
+- ID yang diuji: [Isi ID positif yang tidak memiliki record]
+- Pesan kesalahan: [Ditampilkan/Tidak ditampilkan]
+- Formulir edit: [Ditampilkan/Tidak ditampilkan]
+- Tombol Simpan Perubahan: [Ditampilkan/Tidak ditampilkan]
+
+**Catatan hasil pengujian:**
+
+[Tuliskan hasil aktual untuk kedua kondisi pengujian.]
+
+**Status pengujian:** [Berhasil/Belum berhasil]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "menangani kondisi primary key dan record tidak ditemukan P14"
+git push
