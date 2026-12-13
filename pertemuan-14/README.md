@@ -60,3 +60,45 @@ git push
 git add .
 git commit -m "memeriksa artefak baseline P13 untuk pengembangan P14"
 git push
+
+## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
+
+**Lokasi direktori proyek:**
+
+`C:\laragon\www\pwd\[direktori-proyek]\pertemuan-14\`
+
+**Hasil pemeriksaan struktur direktori:**
+
+- `index.php`: [Tersedia/Tidak tersedia]
+- `fungsi.php`: [Tersedia/Tidak tersedia]
+- `koneksi.php`: [Tersedia/Tidak tersedia]
+- `script.js`: [Tersedia/Tidak tersedia]
+- `style.css`: [Tersedia/Tidak tersedia]
+- `README.md`: [Tersedia/Tidak tersedia]
+- `database p13.sql`: [Tersedia/Tidak tersedia]
+- Direktori `img/` dan berkas `foto-profil.jpg`: [Tersedia/Tidak tersedia]
+
+**Hasil pemeriksaan layanan:**
+
+- Apache: [Berjalan/Tidak berjalan]
+- MySQL: [Berjalan/Tidak berjalan]
+
+**Alamat aplikasi P14:**
+
+`http://localhost/pwd/[direktori-proyek]/pertemuan-14/`
+
+**Hasil pengujian aplikasi:**
+
+- Halaman utama: [Dapat diakses/Tidak dapat diakses]
+- Tampilan profil dan navigasi: [Sesuai/Tidak sesuai]
+- Penyajian data kontak: [Data berhasil ditampilkan/Data tidak berhasil ditampilkan]
+
+**Catatan hasil pemeriksaan:**
+
+[Tuliskan hasil pemeriksaan aktual struktur direktori, layanan, dan akses aplikasi.]
+
+**Status pemeriksaan:** [Berhasil/Belum berhasil]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
