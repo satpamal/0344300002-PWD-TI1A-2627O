@@ -807,3 +807,30 @@ git push
 git add .
 git commit -m "menangani kondisi primary key dan record tidak ditemukan P14"
 git push
+
+## J.1 Memastikan Pemisahan Aksi Formulir
+
+**Hasil pemeriksaan formulir tambah:**
+
+- Nilai `aksi`: tambah
+- Primary key: Tidak dikirimkan
+
+**Hasil pemeriksaan formulir edit:**
+
+- Nilai `aksi`: update
+- Primary key: [Isi ID record yang diperiksa]
+
+**Hasil pemeriksaan record tidak ditemukan:**
+
+- Aksi UPDATE: Tidak dikirimkan
+- Primary key UPDATE: Tidak dikirimkan
+
+**Catatan hasil pemeriksaan:**
+
+[Tuliskan hasil pemeriksaan aktual.]
+
+**Status:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "memastikan pemisahan aksi formulir tambah dan edit P14"
+git push
