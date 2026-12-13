@@ -277,3 +277,25 @@ git push
 git add .
 git commit -m "memeriksa metode permintaan formulir P14"
 git push
+
+## E.2 Pemeriksaan Aksi Formulir
+
+- Berkas: `index.php`
+- Variabel aksi: `$aksiForm`
+- Nilai yang diizinkan: `tambah` dan `update`
+- Pemeriksaan menggunakan: `in_array()`
+- Penanganan aksi tidak valid: Session, redirect, dan `exit`.
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan penempatan kode dan kesesuaian nilai aksi dengan hidden input formulir.]
+
+**Status:** [Selesai/Belum selesai]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "menambahkan pemeriksaan aksi formulir P14"
+git push
