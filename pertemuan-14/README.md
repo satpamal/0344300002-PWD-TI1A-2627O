@@ -37,3 +37,26 @@ Operasi CREATE dan READ dari P13 tetap dipertahankan. Operasi DELETE tidak terma
 git add .
 git commit -m "mendokumentasikan ruang lingkup pengembangan P14"
 git push
+
+## B.1 Pemeriksaan Artefak Baseline P13
+
+- Direktori sumber: `pertemuan-13/`
+- Status aplikasi: [Dapat dijalankan/Tidak dapat dijalankan]
+- Tampilan profil dan navigasi: [Berfungsi/Tidak berfungsi]
+- Fitur READ: [Data berhasil ditampilkan/Tidak berhasil ditampilkan]
+- Formulir edit: [Data record berhasil ditampilkan/Tidak berhasil ditampilkan]
+- Fitur CREATE: [Berhasil/Tidak berhasil]
+
+**Catatan hasil pemeriksaan:**
+
+[Tuliskan hasil pemeriksaan aktual aplikasi P13, termasuk kondisi daftar data, formulir edit, dan formulir tambah.]
+
+**Status pemeriksaan:** [Berhasil/Belum berhasil]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "memeriksa artefak baseline P13 untuk pengembangan P14"
+git push
