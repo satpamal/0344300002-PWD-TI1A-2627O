@@ -530,3 +530,22 @@ git push
 git add .
 git commit -m "mengikat parameter kueri UPDATE P14"
 git push
+
+## G.5 Eksekusi Kueri UPDATE
+
+- Fungsi eksekusi: `mysqli_stmt_execute()`
+- Statement: `$stmtUpdate`
+- Pesan keberhasilan: `$_SESSION["status_validasi"]`
+- Pesan kegagalan: `$_SESSION["form_errors"]`
+- Pemertahanan nilai masukan: `$_SESSION["old_input"]`
+- Penutupan statement: `mysqli_stmt_close()`
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan struktur eksekusi dan penanganan hasil UPDATE.]
+
+**Status:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "menjalankan kueri UPDATE menggunakan mysqli P14"
+git push
