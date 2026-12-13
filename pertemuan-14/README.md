@@ -512,3 +512,21 @@ git push
 git add .
 git commit -m "menyiapkan statement UPDATE menggunakan mysqli_prepare"
 git push
+
+## G.4 Pengikatan Parameter UPDATE
+
+- Fungsi: `mysqli_stmt_bind_param()`
+- Statement: `$stmtUpdate`
+- String tipe: `ssisssssi`
+- Jumlah parameter: 9
+- Primary key: `$idUpdate`
+
+**Hasil pemeriksaan aktual:**
+
+[Tuliskan hasil pemeriksaan jumlah placeholder, urutan variabel, dan tipe parameter.]
+
+**Status:** [Selesai/Belum selesai]
+
+git add .
+git commit -m "mengikat parameter kueri UPDATE P14"
+git push

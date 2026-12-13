@@ -184,6 +184,21 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 			$minat = implode(", ", $minatValid);
 			$sqlUpdate = "UPDATE tbl_kontak_nim SET nama = ?, email = ?, semester = ?, tanggal = ?, jenis_pesan = ?, minat = ?, prodi = ?, pesan = ? WHERE id = ?";
 			$stmtUpdate = mysqli_prepare($koneksi, $sqlUpdate);
+			if ($stmtUpdate) {
+				mysqli_stmt_bind_param(
+					$stmtUpdate,
+					"ssisssssi",
+					$nama,
+					$email,
+					$semesterValid,
+					$tanggal,
+					$jenisPesan,
+					$minat,
+					$prodi,
+					$pesan,
+					$idUpdate
+				);
+			}
 		}
 	} else {
 		// Proses CREATE tetap dipertahankan.
