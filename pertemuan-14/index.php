@@ -280,6 +280,7 @@ $oldInput = $_SESSION["old_input"] ?? [];
 $hasOldInput = isset($_SESSION["old_input"]);
 // P14
 $blokirForm = $_SESSION["blokir_form"] ?? false;
+#$blokirForm = true; #sementara
 
 // Menghapus data sementara agar hanya ditampilkan satu kali.
 unset($_SESSION["form_errors"]);
