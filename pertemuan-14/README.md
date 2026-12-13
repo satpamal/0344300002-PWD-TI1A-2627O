@@ -699,3 +699,26 @@ git push
 git add .
 git commit -m "mempertahankan nilai masukan gagal UPDATE P14"
 git push
+
+## I.2 Pengambilan Nilai Masukan dari Session
+
+**Hasil pemeriksaan kode:**
+
+- Pengambilan `$oldInput`: [Sesuai/Belum sesuai]
+- Deklarasi `$hasOldInput`: [Sesuai/Belum sesuai]
+- Penghapusan `$_SESSION["old_input"]`: [Sesuai/Belum sesuai]
+- Urutan penempatan kode: [Sesuai/Belum sesuai]
+
+**Catatan hasil pemeriksaan:**
+
+[Tuliskan hasil pemeriksaan aktual.]
+
+**Status pemeriksaan:** [Sesuai/Belum sesuai]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "mengambil kembali nilai masukan dari session P14"
+git push
