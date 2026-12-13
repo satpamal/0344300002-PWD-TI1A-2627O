@@ -203,3 +203,29 @@ git push
 git add .
 git commit -m "mengaktifkan pengiriman formulir edit melalui POST"
 git push
+
+## D.3 Menambahkan Aksi Formulir dan Primary Key
+
+- Berkas: `index.php`
+- Lokasi penambahan: Setelah elemen pembuka `<form>` dan sebelum `form-feedback`.
+- Input tersembunyi `aksi`: [Sudah ditambahkan/Belum ditambahkan]
+- Input tersembunyi `id` pada mode edit: [Sudah ditambahkan/Belum ditambahkan]
+
+**Hasil pemeriksaan formulir edit:**
+
+- Nilai `aksi`: [update/Tidak sesuai]
+- Nilai `id`: [Isi ID record yang diperiksa]
+
+**Hasil pemeriksaan formulir tambah:**
+
+- Nilai `aksi`: [tambah/Tidak sesuai]
+
+**Status:** [Selesai/Belum selesai]
+
+**Catatan kendala:**
+
+[Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+git add .
+git commit -m "menambahkan aksi formulir dan primary key P14"
+git push
