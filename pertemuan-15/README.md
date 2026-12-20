@@ -112,3 +112,35 @@ git add .
 git commit -m "menyiapkan direktori dan lingkungan pengembangan P15"
 git push
 ```
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+
+- Nama basis data: `db_pwd_nim`
+- Nama tabel: `tbl_kontak_nim`
+- Atribut primary key: `id`
+- Tipe data `id`: `INT`
+- `AUTO_INCREMENT`: [Ya/Tidak]
+- Jumlah record saat pemeriksaan: [Isi jumlah aktual]
+- Record yang tersedia untuk pengujian: [Isi ID aktual]
+
+**Hasil pemeriksaan:**
+
+- Basis data tersedia: [Ya/Tidak]
+- Tabel kontak tersedia: [Ya/Tidak]
+- Struktur atribut sesuai: [Ya/Tidak]
+- Primary key dan `AUTO_INCREMENT` sesuai: [Ya/Tidak]
+- Record kontak tersedia: [Ya/Tidak]
+
+**Catatan hasil pemeriksaan:**
+
+[Tuliskan hasil pemeriksaan aktual basis data, struktur tabel, dan record yang tersedia.]
+
+**Status pemeriksaan:** [Berhasil/Belum berhasil]
+
+**Catatan kendala:** [Tuliskan kendala yang ditemukan atau "Tidak ada".]
+
+```bash
+git add .
+git commit -m "memeriksa kesiapan basis data dan tabel kontak P15"
+git push
+```
