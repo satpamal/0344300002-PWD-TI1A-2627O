@@ -173,3 +173,17 @@ git add .
 git commit -m "menambahkan aksi DELETE pada pemrosesan POST"
 git push
 ```
+
+### D.2 Validasi Primary Key DELETE
+
+- Berkas: `index.php`
+- Variabel: `$idInput` dan `$idHapus`.
+- Validasi: `FILTER_VALIDATE_INT` dengan minimum `1`.
+- Status: Kode validasi telah ditambahkan.
+- Pengujian fungsional: Dilakukan pada tahap G.
+
+```bash
+git add .
+git commit -m "menambahkan validasi primary key DELETE"
+git push
+```
