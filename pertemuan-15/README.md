@@ -220,3 +220,20 @@ git add .
 git commit -m "memeriksa penerapan PRG dan flash message DELETE"
 git push
 ```
+
+### G. Menambahkan Formulir DELETE
+
+- Berkas: `index.php` dan `style.css`.
+- Formulir: POST dengan nilai `aksi` dan `id`.
+- Konfirmasi: JavaScript `confirm()`.
+- Tampilan: Tombol Edit dan Delete pada setiap record.
+- Pengujian pembatalan penghapusan: Berhasil.
+- Pengujian penghapusan dan pesan flash: Berhasil.
+- Pemeriksaan data setelah halaman dimuat ulang: Berhasil.
+- Status: Selesai.
+
+```bash
+git add .
+git commit -m "menambahkan formulir DELETE pada halaman READ"
+git push
+```
