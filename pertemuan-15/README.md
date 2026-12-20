@@ -160,3 +160,16 @@ git add .
 git commit -m "mendokumentasikan alur operasi DELETE P15"
 git push
 ```
+
+### D.1 Menambahkan Aksi DELETE
+
+- Berkas: `index.php`
+- Lokasi: Pemeriksaan daftar aksi formulir POST.
+- Aksi yang diizinkan: `tambah`, `update`, dan `hapus`.
+- Status: Selesai.
+
+```bash
+git add .
+git commit -m "menambahkan aksi DELETE pada pemrosesan POST"
+git push
+```
