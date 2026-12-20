@@ -205,3 +205,18 @@ git add .
 git commit -m "menambahkan eksekusi DELETE dengan prepared statement"
 git push
 ```
+
+### F. Menerapkan PRG dan Flash Message
+
+- Pengalihan: `index.php#contact` setelah pemrosesan DELETE.
+- Pola: Post-Redirect-Get (PRG).
+- Pesan: Keberhasilan dan kesalahan melalui session.
+- Penampilan pesan: Menggunakan mekanisme flash message P14.
+- Pengujian fungsional: Dilakukan pada tahap G.
+- Status: Pemeriksaan kode selesai.
+
+```bash
+git add .
+git commit -m "memeriksa penerapan PRG dan flash message DELETE"
+git push
+```
