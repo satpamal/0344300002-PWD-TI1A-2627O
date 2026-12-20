@@ -144,3 +144,19 @@ git add .
 git commit -m "memeriksa kesiapan basis data dan tabel kontak P15"
 git push
 ```
+
+### Tahap C – Memahami Konsep dan Alur Operasi DELETE
+
+- Operasi: DELETE berdasarkan primary key (`id`).
+- Metode pengiriman: POST setelah konfirmasi pengguna.
+- Pemrosesan: Validasi primary key dan MySQLi Prepared Statement.
+- Penanganan hasil: PRG dan flash message berbasis session.
+- Tujuan penghapusan: Satu record pada tabel `tbl_kontak_nim`.
+- Perubahan kode: Belum dilakukan pada tahap ini.
+- Status: Alur operasi DELETE telah dipahami.
+
+```bash
+git add .
+git commit -m "mendokumentasikan alur operasi DELETE P15"
+git push
+```
