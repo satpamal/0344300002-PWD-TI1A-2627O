@@ -237,3 +237,18 @@ git add .
 git commit -m "menambahkan formulir DELETE pada halaman READ"
 git push
 ```
+
+### H. Persiapan UAS
+
+- Ruang lingkup: Pengembangan aplikasi CRUD satu tabel.
+- Materi: HTML, CSS, PHP, MySQLi, validasi, session, PRG, dan Git/GitHub.
+- Durasi UAS: 100 menit.
+- Lingkungan pengerjaan: Laragon dan localhost.
+- Pengumpulan: Repositori GitHub dan LMS.
+- Status: Persiapan teknis dan materi telah diperiksa.
+
+```bash
+git add .
+git commit -m "mendokumentasikan persiapan UAS PWD"
+git push
+```
